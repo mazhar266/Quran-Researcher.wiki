@@ -14,7 +14,7 @@ A tour of the app, pillar by pillar.
 
 **Navigation.** Home tabs: Surahs / Juz / Bookmarks / Research. Deep links work everywhere (`/surah/2?ayah=255`, `/mushaf/302`). The floating button resumes your last-read position, saved automatically as you scroll.
 
-**Themes.** Light, dark, and a sepia "paper" mode for long sessions.
+**Themes.** Light, dark, a sepia "paper" mode for long sessions, and a true-black **(OLED)** mode that switches pixels off on OLED panels. In dark and OLED themes the mushaf's per-page fonts are stripped of their baked-in colour so the glyphs take the theme's text colour.
 
 ## Listen
 
